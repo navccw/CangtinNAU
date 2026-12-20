@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt Bàn Nhóm - Căng Tin Đại Học Nghệ An</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .banner-dat-ban {
+      min-height: 260px;
+    }
+
+    .anh-nen-banner {
+      object-fit: cover;
+      filter: brightness(40%);
+      z-index: 0;
+    }
+
+    .zone-card {
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: 2px solid #dee2e6;
+    }
+
+    .zone-card:hover {
+      border-color: #ffc107;
+      background-color: #fffdf5;
+    }
+
+    .btn-check:checked + .zone-card {
+      border-color: #ffc107;
+      background-color: #fff8e1;
+      box-shadow: 0 0.125rem 0.5rem rgba(255, 193, 7, 0.25);
+    }
+
+    .combo-item {
+      border-bottom: 1px dashed #dee2e6;
+      padding: 8px 0;
+    }
+
+    .combo-item:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-dark text-white-50 py-2 small border-bottom border-secondary">
+    <div class="container d-flex justify-content-between flex-wrap">
+      <span><i class="bi bi-telephone text-warning"></i> 0238 3855 678</span>
+      <span><i class="bi bi-geo-alt text-warning"></i> Căng Tin - ĐH Nghệ An</span>
+      <span>Mở cửa: Thứ 2 - Thứ 7 | 06:30 - 20:30</span>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="index.html">CĂNG TIN NAU</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuChinh">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuChinh">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+          <li class="nav-item"><a href="gioithieu.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item"><a href="monan.html" class="nav-link">Thực đơn</a></li>
+          <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="datban.html" class="nav-link active text-warning fw-bold">Đặt bàn</a></li>
+          <li class="nav-item ms-lg-3">
+            <a href="monan.html" class="btn btn-warning fw-bold text-dark">
+              <i class="bi bi-cart3"></i> Đặt món ngay
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="position-relative overflow-hidden d-flex align-items-center text-center text-white py-5 banner-dat-ban">
+    <img src="images/Khumonan.webp" class="position-absolute top-0 start-0 w-100 h-100 anh-nen-banner" alt="Banner Đặt Bàn Căng Tin NAU">
+    <div class="container position-relative">
+      <h1 class="display-5 fw-bold text-uppercase">Đặt Bàn & Suất Ăn Nhóm</h1>
+      <p class="mb-2">Giữ chỗ trước cho lớp, câu lạc bộ hoặc nhóm học tập tại Căng tin NAU</p>
+      <a href="index.html" class="text-white text-decoration-none">Trang chủ</a>
+      / <span class="text-warning">Đặt bàn</span>
+    </div>
+  </header>
+
+  <main class="py-5 bg-light">
+    <div class="container">
+      <h2 class="visually-hidden">Quy định và ưu đãi đặt bàn</h2>
+      <div class="row g-3 mb-4">
+        <div class="col-md-4">
+          <div class="bg-white p-3 rounded shadow-sm border-start border-4 border-warning h-100">
+            <div class="d-flex align-items-center">
+              <i class="bi bi-clock-history fs-3 text-warning me-3"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-1">Giữ bàn trong 15 phút</h3>
+                <p class="small text-muted mb-0">Vui lòng đến đúng giờ. Bàn sẽ tự động nhường cho nhóm khác nếu trễ quá 15 phút.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bg-white p-3 rounded shadow-sm border-start border-4 border-success h-100">
+            <div class="d-flex align-items-center">
+              <i class="bi bi-people-fill fs-3 text-success me-3"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-1">Ưu đãi nhóm từ 10 người</h3>
+                <p class="small text-muted mb-0">Tặng kèm 1 bình trà đá lớn hoặc giảm 5% tổng hóa đơn suất ăn đặt trước.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bg-white p-3 rounded shadow-sm border-start border-4 border-primary h-100">
+            <div class="d-flex align-items-center">
+              <i class="bi bi-lightning-charge-fill fs-3 text-primary me-3"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-1">Phục vụ nhanh giờ tan ca</h3>
+                <p class="small text-muted mb-0">Đặt trước món giúp nhóm bạn có ngay bữa trưa nóng hổi lúc 11:30 không cần xếp hàng.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 bg-white p-4 rounded shadow-sm">
+        <div class="col-lg-7">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="h4 fw-bold mb-0"><i class="bi bi-calendar-check text-warning me-2"></i>Thông Tin Đặt Bàn</h2>
+            <span class="badge bg-warning text-dark">Miễn phí giữ chỗ</span>
+          </div>
+
+          <form id="form-dat-ban">
+            <p class="text-uppercase text-muted small fw-bold mb-2 border-bottom pb-1">1. Thông tin liên hệ</p>
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <label class="form-label small fw-bold" for="hoTen">Họ và tên người đặt <span class="text-danger">*</span></label>
+                <input type="text" id="hoTen" class="form-control" placeholder="VD: Nguyễn Văn An" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold" for="doiTuong">Đối tượng <span class="text-danger">*</span></label>
+                <select id="doiTuong" class="form-select">
+                  <option value="Sinh viên">Sinh viên</option>
+                  <option value="Câu lạc bộ / Đội nhóm">Câu lạc bộ / Đội nhóm</option>
+                  <option value="Giảng viên / Cán bộ">Giảng viên / Cán bộ</option>
+                  <option value="Khách ngoài trường">Khách ngoài trường</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold" for="maSv">Mã SV / Lớp / Đơn vị <span class="text-danger">*</span></label>
+                <input type="text" id="maSv" class="form-control" placeholder="VD: 2451010123 - K24 CNTT" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold" for="soDienThoai">Số điện thoại (Zalo) <span class="text-danger">*</span></label>
+                <input type="tel" id="soDienThoai" class="form-control" placeholder="09xx xxx xxx" pattern="[0-9]{9,11}" required>
+              </div>
+            </div>
+
+            <p class="text-uppercase text-muted small fw-bold mb-2 border-bottom pb-1">2. Thời gian & Quy mô nhóm</p>
+            <div class="row g-3 mb-4">
+              <div class="col-md-4">
+                <label class="form-label small fw-bold" for="ngayDat">Ngày đến <span class="text-danger">*</span></label>
+                <input type="date" id="ngayDat" class="form-control" required>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label small fw-bold" for="gioDen">Khung giờ đến <span class="text-danger">*</span></label>
+                <input type="time" id="gioDen" class="form-control" min="06:30" max="20:00" value="11:30" required>
+                <div class="form-text small">06:30 - 20:00</div>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label small fw-bold" for="soNguoi">Số người dự kiến <span class="text-danger">*</span></label>
+                <input type="number" id="soNguoi" class="form-control" min="2" max="60" value="4" required>
+                <div class="form-text small">Từ 2 đến 60 người</div>
+              </div>
+              <div class="col-12">
+                <span class="form-label small fw-bold d-block">Mục đích sử dụng bàn</span>
+                <div class="d-flex flex-wrap gap-2">
+                  <input type="radio" class="btn-check" name="mucDich" id="md1" value="Ăn trưa / Ăn tối nhóm" checked>
+                  <label class="btn btn-outline-secondary btn-sm" for="md1">Ăn trưa / Ăn tối nhóm</label>
+                  <input type="radio" class="btn-check" name="mucDich" id="md2" value="Học nhóm / Thảo luận">
+                  <label class="btn btn-outline-secondary btn-sm" for="md2">Học nhóm / Thảo luận</label>
+                  <input type="radio" class="btn-check" name="mucDich" id="md3" value="Họp CLB / Sự kiện nhỏ">
+                  <label class="btn btn-outline-secondary btn-sm" for="md3">Họp CLB / Sự kiện nhỏ</label>
+                  <input type="radio" class="btn-check" name="mucDich" id="md4" value="Liên hoan lớp">
+                  <label class="btn btn-outline-secondary btn-sm" for="md4">Liên hoan lớp</label>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-uppercase text-muted small fw-bold mb-2 border-bottom pb-1">3. Chọn khu vực ngồi mong muốn</p>
+            <div class="row g-2 mb-4">
+              <div class="col-6 col-md-3">
+                <input type="radio" class="btn-check" name="khuVuc" id="kv1" value="Sảnh chính Tầng 1" checked>
+                <label class="card zone-card p-2 text-center h-100" for="kv1">
+                  <i class="bi bi-shop fs-4 text-warning d-block"></i>
+                  <span class="fw-bold small mt-1 d-block">Sảnh Tầng 1</span>
+                  <span class="text-muted d-block" style="font-size: 0.72rem;">Gần quầy lấy đồ, thoáng mát</span>
+                </label>
+              </div>
+              <div class="col-6 col-md-3">
+                <input type="radio" class="btn-check" name="khuVuc" id="kv2" value="Phòng lạnh Tầng 2">
+                <label class="card zone-card p-2 text-center h-100" for="kv2">
+                  <i class="bi bi-snow fs-4 text-info d-block"></i>
+                  <span class="fw-bold small mt-1 d-block">Máy lạnh Tầng 2</span>
+                  <span class="text-muted d-block" style="font-size: 0.72rem;">Mát mẻ, phù hợp nhóm lớn</span>
+                </label>
+              </div>
+              <div class="col-6 col-md-3">
+                <input type="radio" class="btn-check" name="khuVuc" id="kv3" value="Góc học nhóm / Ổ cắm">
+                <label class="card zone-card p-2 text-center h-100" for="kv3">
+                  <i class="bi bi-laptop fs-4 text-primary d-block"></i>
+                  <span class="fw-bold small mt-1 d-block">Góc học nhóm</span>
+                  <span class="text-muted d-block" style="font-size: 0.72rem;">Có sẵn ổ cắm điện, yên tĩnh</span>
+                </label>
+              </div>
+              <div class="col-6 col-md-3">
+                <input type="radio" class="btn-check" name="khuVuc" id="kv4" value="Khu sân vườn">
+                <label class="card zone-card p-2 text-center h-100" for="kv4">
+                  <i class="bi bi-tree fs-4 text-success d-block"></i>
+                  <span class="fw-bold small mt-1 d-block">Sân vườn</span>
+                  <span class="text-muted d-block" style="font-size: 0.72rem;">Thoải mái, hợp buổi chiều tối</span>
+                </label>
+              </div>
+            </div>
+
+            <p class="text-uppercase text-muted small fw-bold mb-2 border-bottom pb-1">4. Đặt trước món ăn (Không bắt buộc)</p>
+            <div class="bg-light p-3 rounded border mb-3">
+              <div class="small text-muted mb-2">Chọn nhanh số lượng món để bếp chuẩn bị sẵn trước khi nhóm bạn tới:</div>
+              <div class="combo-item d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="fw-semibold small">Cơm sườn nướng mật ong</span>
+                  <span class="text-muted small d-block">25.000đ / suất</span>
+                </div>
+                <input type="number" class="form-control form-control-sm food-qty" data-name="Cơm sườn nướng" data-price="25000" min="0" max="50" value="0" style="width: 75px;">
+              </div>
+              <div class="combo-item d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="fw-semibold small">Cơm gà xối mỡ</span>
+                  <span class="text-muted small d-block">28.000đ / suất</span>
+                </div>
+                <input type="number" class="form-control form-control-sm food-qty" data-name="Cơm gà xối mỡ" data-price="28000" min="0" max="50" value="0" style="width: 75px;">
+              </div>
+              <div class="combo-item d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="fw-semibold small">Bún bò Huế đặc biệt</span>
+                  <span class="text-muted small d-block">25.000đ / tô</span>
+                </div>
+                <input type="number" class="form-control form-control-sm food-qty" data-name="Bún bò Huế" data-price="25000" min="0" max="50" value="0" style="width: 75px;">
+              </div>
+              <div class="combo-item d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="fw-semibold small">Trà chanh / Trà đào cam sả</span>
+                  <span class="text-muted small d-block">12.000đ / ly</span>
+                </div>
+                <input type="number" class="form-control form-control-sm food-qty" data-name="Trà chanh/Trà đào" data-price="12000" min="0" max="50" value="0" style="width: 75px;">
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-2 mt-2 border-top">
+                <span class="small fw-bold">Tạm tính món đặt trước:</span>
+                <span class="fw-bold text-danger" id="tongTienMon">0đ</span>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label small fw-bold" for="ghiChu">Ghi chú thêm cho căng tin</label>
+              <textarea id="ghiChu" class="form-control" rows="2" placeholder="VD: Cần ghép 2 bàn dài, có 1 suất không hành, mượn thêm micro/bảng viết..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-warning fw-bold w-100 py-2 fs-6 shadow-sm">
+              <i class="bi bi-check2-circle me-1"></i> Xác Nhận Đặt Bàn Ngay
+            </button>
+          </form>
+        </div>
+
+        <div class="col-lg-5">
+          <h2 class="h4 fw-bold mb-3"><i class="bi bi-geo-alt text-warning me-2"></i>Vị Trí Căng Tin - NAU</h2>
+          <p class="text-muted small mb-2"><strong>Địa chỉ:</strong> Khu nhà ăn sinh viên, Trường Đại học Nghệ An — Số 51, đường Lý Tự Trọng, phường Hà Huy Tập, TP. Vinh, Nghệ An.</p>
+          <div class="ratio ratio-16x9 rounded overflow-hidden border mb-4">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3779.643343211623!2d105.69346967501715!3d18.68001598244471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3139cddf0bf20f23%3A0x86154b56a284fa6d!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBOZ2jhu4cgQW4!5e0!3m2!1svi!2s!4v1700000000000" title="Bản đồ Căng tin Đại học Nghệ An" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+
+          <div class="card border-0 bg-light mb-4">
+            <div class="card-body">
+              <h3 class="h6 fw-bold mb-2"><i class="bi bi-bar-chart-fill text-warning me-1"></i> Mật độ khách trong ngày</h3>
+              <div class="small mb-1 d-flex justify-content-between">
+                <span>06:30 - 09:00 (Ăn sáng)</span>
+                <span class="text-success fw-semibold">Thoáng chỗ</span>
+              </div>
+              <div class="progress mb-2" style="height: 6px;">
+                <div class="progress-bar bg-success" style="width: 45%"></div>
+              </div>
+              <div class="small mb-1 d-flex justify-content-between">
+                <span>11:15 - 12:30 (Cao điểm trưa)</span>
+                <span class="text-danger fw-semibold">Đông (Nên đặt trước)</span>
+              </div>
+              <div class="progress mb-2" style="height: 6px;">
+                <div class="progress-bar bg-danger" style="width: 90%"></div>
+              </div>
+              <div class="small mb-1 d-flex justify-content-between">
+                <span>14:00 - 17:00 (Học nhóm / Đồ uống)</span>
+                <span class="text-primary fw-semibold">Rất thoáng</span>
+              </div>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar bg-primary" style="width: 30%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card border">
+            <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center py-2">
+              <span class="small fw-bold"><i class="bi bi-receipt text-warning me-1"></i> Lịch đặt bàn gần đây của bạn</span>
+              <button type="button" id="btnXoaLichSu" class="btn btn-sm btn-outline-light py-0 px-2" style="font-size: 0.75rem;">Xóa tất cả</button>
+            </div>
+            <div class="card-body p-3" id="danhSachDatBan">
+              <p class="text-muted small mb-0 text-center">Chưa có lịch đặt bàn nào được lưu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal fade" id="modalXacNhan" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-warning">
+          <h2 class="modal-title h5 fw-bold text-dark"><i class="bi bi-check-circle-fill me-2"></i>Đặt Bàn Thành Công!</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="noiDungModal"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Đóng</button>
+          <a href="monan.html" class="btn btn-warning btn-sm fw-bold">Xem thêm thực đơn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-md-4">
+          <h2 class="text-warning fw-bold h5">Căng Tin ĐH Nghệ An</h2>
+          <p class="text-white-50 small">Phục vụ các bữa ăn sáng, trưa, tối và đồ uống sạch sẽ, dinh dưỡng với mức giá ưu đãi dành riêng cho sinh viên và giảng viên nhà trường.</p>
+        </div>
+        <div class="col-md-4">
+          <h2 class="text-warning fw-bold h5">Thời gian phục vụ</h2>
+          <ul class="list-unstyled text-white-50 small">
+            <li>Bữa sáng: 06:30 - 09:30</li>
+            <li>Bữa trưa: 10:30 - 13:30</li>
+            <li>Ăn vặt & Đồ uống: 06:30 - 20:30</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h2 class="text-warning fw-bold h5">Góp ý món ăn mới</h2>
+          <div class="input-group input-group-sm">
+            <input type="text" id="input-gop-y-footer" class="form-control" placeholder="Nhập tên món bạn muốn thêm...">
+            <button class="btn btn-warning fw-bold" type="button" id="btn-gop-y-footer">Gửi</button>
+          </div>
+        </div>
+      </div>
+      <div class="text-center text-white-50 small border-top border-secondary pt-3">
+        © 2026 Hệ thống Căng tin Sinh viên - Trường Đại học Nghệ An (NAU).
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const inputNgayDat = document.getElementById("ngayDat");
+    const today = new Date().toISOString().split("T")[0];
+    inputNgayDat.min = today;
+    inputNgayDat.value = today;
+
+    const foodInputs = document.querySelectorAll(".food-qty");
+    const tongTienEl = document.getElementById("tongTienMon");
+
+    function tinhTongTienMon() {
+      let tong = 0;
+      foodInputs.forEach(input => {
+        tong += (parseInt(input.value) || 0) * (parseInt(input.dataset.price) || 0);
+      });
+      tongTienEl.textContent = tong.toLocaleString("vi-VN") + "đ";
+      return tong;
+    }
+
+    foodInputs.forEach(input => input.addEventListener("input", tinhTongTienMon));
+
+    function renderLichSu() {
+      const container = document.getElementById("danhSachDatBan");
+      const list = JSON.parse(localStorage.getItem("nau_reservations") || "[]");
+      if (list.length === 0) {
+        container.innerHTML = '<p class="text-muted small mb-0 text-center">Chưa có lịch đặt bàn nào được lưu.</p>';
+        return;
+      }
+      container.innerHTML = list.map((item, index) => `
+        <div class="border rounded p-2 mb-2 bg-light small">
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold text-primary">#${item.maDatBan} - ${item.hoTen}</span>
+            <span class="badge bg-success">Đã giữ chỗ</span>
+          </div>
+          <div class="text-muted mt-1"><i class="bi bi-calendar-event"></i> ${item.ngayDat} lúc <strong>${item.gioDen}</strong> | ${item.soNguoi} người</div>
+          <div class="text-muted"><i class="bi bi-pin-map"></i> ${item.khuVuc} (${item.mucDich})</div>
+          ${item.monDatTruoc.length > 0 ? `<div class="text-dark mt-1"><strong>Món trước:</strong> ${item.monDatTruoc.join(", ")}</div>` : ""}
+          <div class="text-end mt-1">
+            <button type="button" class="btn btn-link text-danger p-0 small text-decoration-none" onclick="huyLich(${index})">Hủy lịch này</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    window.huyLich = function(index) {
+      if (confirm("Bạn có chắc muốn hủy lịch đặt bàn này?")) {
+        const list = JSON.parse(localStorage.getItem("nau_reservations") || "[]");
+        list.splice(index, 1);
+        localStorage.setItem("nau_reservations", JSON.stringify(list));
+        renderLichSu();
+      }
+    };
+
+    document.getElementById("btnXoaLichSu").addEventListener("click", function() {
+      localStorage.removeItem("nau_reservations");
+      renderLichSu();
+    });
+
+    document.getElementById("form-dat-ban").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const maDatBan = "NAU-" + Math.floor(1000 + Math.random() * 9000);
+      const hoTen = document.getElementById("hoTen").value.trim();
+      const doiTuong = document.getElementById("doiTuong").value;
+      const maSv = document.getElementById("maSv").value.trim();
+      const soDienThoai = document.getElementById("soDienThoai").value.trim();
+      const ngayDat = document.getElementById("ngayDat").value;
+      const gioDen = document.getElementById("gioDen").value;
+      const soNguoi = document.getElementById("soNguoi").value;
+      const mucDich = document.querySelector('input[name="mucDich"]:checked').value;
+      const khuVuc = document.querySelector('input[name="khuVuc"]:checked').value;
+      const ghiChu = document.getElementById("ghiChu").value.trim();
+
+      const monDatTruoc = [];
+      foodInputs.forEach(input => {
+        const qty = parseInt(input.value) || 0;
+        if (qty > 0) monDatTruoc.push(`${input.dataset.name} (x${qty})`);
+      });
+      const tongTien = tinhTongTienMon();
+
+      const list = JSON.parse(localStorage.getItem("nau_reservations") || "[]");
+      list.unshift({ maDatBan, hoTen, doiTuong, maSv, soDienThoai, ngayDat, gioDen, soNguoi, mucDich, khuVuc, monDatTruoc, tongTien, ghiChu });
+      localStorage.setItem("nau_reservations", JSON.stringify(list));
+      renderLichSu();
+
+      document.getElementById("noiDungModal").innerHTML = `
+        <div class="text-center mb-3">
+          <div class="text-muted small">MÃ XÁC NHẬN GIỮ CHỖ</div>
+          <h3 class="fw-bold text-primary mb-0">${maDatBan}</h3>
+          <span class="small text-muted">Vui lòng đưa mã này cho nhân viên quầy khi đến</span>
+        </div>
+        <ul class="list-group list-group-flush small">
+          <li class="list-group-item d-flex justify-content-between"><span>Người đặt:</span><strong>${hoTen} (${doiTuong})</strong></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Mã SV / Đơn vị:</span><strong>${maSv}</strong></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Số điện thoại:</span><strong>${soDienThoai}</strong></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Thời gian:</span><strong>${gioDen} - Ngày ${ngayDat}</strong></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Quy mô & Khu vực:</span><strong>${soNguoi} người | ${khuVuc}</strong></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Mục đích:</span><strong>${mucDich}</strong></li>
+          ${monDatTruoc.length > 0 ? `<li class="list-group-item"><span>Món đặt trước:</span><br><strong class="text-dark">${monDatTruoc.join(", ")}</strong> <span class="text-danger fw-bold">(${tongTien.toLocaleString("vi-VN")}đ)</span></li>` : ""}
+          ${ghiChu ? `<li class="list-group-item"><span>Ghi chú:</span> <em>${ghiChu}</em></li>` : ""}
+        </ul>
+      `;
+
+      new bootstrap.Modal(document.getElementById("modalXacNhan")).show();
+      this.reset();
+      inputNgayDat.value = today;
+      tinhTongTienMon();
+    });
+
+    const inputGopY = document.getElementById("input-gop-y-footer");
+    const btnGopY = document.getElementById("btn-gop-y-footer");
+    if (btnGopY && inputGopY) {
+      btnGopY.addEventListener("click", function() {
+        const tenMon = inputGopY.value.trim();
+        if (tenMon === "") {
+          alert("Vui lòng nhập tên món ăn bạn muốn góp ý!");
+          inputGopY.focus();
+          return;
+        }
+        alert('Cảm ơn bạn đã góp ý món "' + tenMon + '"! Căng tin NAU đã ghi nhận.');
+        inputGopY.value = "";
+      });
+    }
+
+    renderLichSu();
+  </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+body { background: #f8f9fa; }
+.banner-trang-con { background: linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)), url("images/Khumonan.webp") center/cover; }
+.anh-mon-an { width: 100%; height: 220px; object-fit: cover; }
+.card-mon { height: 100%; overflow: hidden; border: 0; transition: .25s; }
+.card-mon:hover { transform: translateY(-5px); box-shadow: 0 8px 20px #0002 !important; }
+.card-mon .card-body { min-height: 245px; }
+.card-mon h5 { min-height: 48px; }
+.card-mon p { min-height: 48px; }
+.nut-them-gio, .nut-mua-ngay { font-weight: 600; }
+#bo-loc-mon button { border-radius: 25px; }
+#noi-dung-gio-hang { min-height: 180px; }
+.anh-gio-hang { width: 65px; height: 65px; object-fit: cover; border-radius: 8px; }
+#khung-thong-bao-noi { width: min(360px, 95vw); }
+.thong-bao { padding: 12px 16px; margin-bottom: 8px; border-radius: 8px; color: white; background: #198754; box-shadow: 0 3px 12px #0003; }
+.thong-bao.loi { background: #dc3545; }
+@media (max-width: 576px) { .anh-mon-an { height: 190px; } .banner-trang-con h1 { font-size: 28px; } }

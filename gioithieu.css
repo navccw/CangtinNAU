@@ -1,0 +1,28 @@
+.banner-gioi-thieu {
+  min-height: 260px;
+}
+
+.anh-nen-banner {
+  object-fit: cover;
+  filter: brightness(40%);
+  z-index: 0;
+}
+
+.anh-gioi-thieu {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.anh-khong-gian {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.anh-nhan-vien {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: top;
+}

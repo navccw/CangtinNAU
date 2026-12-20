@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Ẩm Thực - Căng Tin Đại Học Nghệ An</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+  <div class="bg-dark text-white-50 py-2 small border-bottom border-secondary">
+    <div class="container d-flex justify-content-between flex-wrap">
+      <span><i class="bi bi-telephone text-warning"></i> 0238 3855 678</span>
+      <span><i class="bi bi-geo-alt text-warning"></i> Căng Tin - ĐH Nghệ An</span>
+      <span>Mở cửa: Thứ 2 - Thứ 7 | 06:30 - 20:30</span>
+    </div>
+  </div>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="index.html">CĂNG TIN NAU</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuChinh">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuChinh">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+          <li class="nav-item"><a href="gioithieu.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item"><a href="monan.html" class="nav-link">Thực đơn</a></li>
+          <li class="nav-item"><a href="blog.html" class="nav-link active text-warning fw-bold">Blog</a></li>
+          <li class="nav-item"><a href="datban.html" class="nav-link">Đặt bàn</a></li>
+          <li class="nav-item ms-lg-3">
+            <a href="monan.html" class="btn btn-warning fw-bold text-dark">
+              <i class="bi bi-cart3"></i> Đặt món ngay
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="banner-trang-con text-center text-white py-5">
+    <img src="images/Khumonan.webp" class="anh-nen-banner" alt="Banner Góc Ẩm Thực">
+    <div class="container">
+      <h1 class="display-5 fw-bold">GÓC ẨM THỰC SINH VIÊN</h1>
+      <p>Khám phá câu chuyện hậu trường, bí quyết chế biến và ưu đãi các món ăn tại Căng tin NAU</p>
+      <a href="index.html" class="text-white text-decoration-none">Trang chủ</a> / <span class="text-warning">Blog</span>
+    </div>
+  </header>
+  <main class="py-5 bg-light">
+    <div class="container">
+      <div class="row g-3 align-items-center justify-content-between mb-4 bg-white p-3 rounded shadow-sm">
+        <div class="col-md-7 d-flex flex-wrap gap-2" id="bo-loc-chu-de">
+          <button type="button" class="btn btn-warning btn-sm fw-bold" data-chu-de="tat-ca">Tất cả bài viết (9)</button>
+          <button type="button" class="btn btn-outline-dark btn-sm" data-chu-de="mon-chinh">Món chính</button>
+          <button type="button" class="btn btn-outline-dark btn-sm" data-chu-de="an-vat">Ăn vặt</button>
+          <button type="button" class="btn btn-outline-dark btn-sm" data-chu-de="do-uong">Đồ uống</button>
+        </div>
+        <div class="col-md-4">
+          <div class="input-group input-group-sm">
+            <span class="input-group-text bg-white"><i class="bi bi-search text-muted"></i></span>
+            <input type="text" id="o-tim-kiem" class="form-control" placeholder="Tìm tên món ăn (VD: cơm sườn, trà đào)...">
+          </div>
+        </div>
+      </div>
+      <div id="trang-1" class="row g-4 danh-sach-trang">
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="mon-chinh">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/ComSuon.png" class="card-img-top anh-mon-an" alt="Cơm sườn nướng mật ong">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">28/11/2026 • Bếp Căng Tin</small>
+                <span class="badge bg-danger">Món chính • 25.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Cơm sườn nướng mật ong - Bữa trưa chắc bụng giá sinh viên</h2>
+              <p class="card-text text-muted small">Sườn cốt lết nướng mật ong thơm lừng, trứng ốp la, dưa chua và canh rau nóng hổi (4.9★ • 128 đánh giá).</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="25.000đ"
+                   data-noi-dung="Chỉ với 25.000đ, các bạn sinh viên đã có ngay suất cơm sườn cốt lết nướng mật ong thơm lừng, mềm mọng bên trong. Mỗi suất ăn đều đi kèm trứng ốp la lòng đào, dưa cải chua giải ngấy và bát canh rau theo ngày. Đây là món ăn đạt 4.9 sao với hơn 128 lượt đánh giá tích cực tại căng tin trường.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 128</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="mon-chinh">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/comga.jpg" class="card-img-top anh-mon-an" alt="Cơm gà thơm ngon">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">25/11/2026 • Bếp Căng Tin</small>
+                <span class="badge bg-danger">Món chính • 28.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Cơm gà thơm ngon da giòn - "Best-seller" mỗi buổi trưa</h2>
+              <p class="card-text text-muted small">Đùi gà luộc da giòn rụm kết hợp hạt cơm nóng dẻo thơm ngon, nhận tới 142 lượt đánh giá 5 sao.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="28.000đ"
+                   data-noi-dung="Với mức giá 28.000đ, Cơm gà thơm ngon luôn nằm trong top món hết sớm nhất mỗi buổi trưa tại Căng tin NAU. Đùi gà tươi được chế biến giữ trọn lớp da vàng giòn, thịt bên trong ngọt mềm, ăn kèm cơm nấu từ nước luộc gà béo ngậy và nước chấm gừng tỏi ớt pha chuẩn vị.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 142</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="mon-chinh">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/banhmitrung.jpg" class="card-img-top anh-mon-an" alt="Bánh mì trứng">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">22/11/2026 • Bếp Căng Tin</small>
+                <span class="badge bg-danger">Món chính • 15.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Bánh mì trứng nóng giòn - Bữa sáng cấp tốc trước giờ vào lớp</h2>
+              <p class="card-text text-muted small">Bánh mì nướng giòn rụm kẹp trứng ốp la thơm ngon, lựa chọn tiết kiệm chỉ 15.000đ cho sinh viên.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="15.000đ"
+                   data-noi-dung="Sợ trễ tiết 1 nhưng vẫn muốn nạp đủ năng lượng? Bánh mì trứng tại căng tin luôn được nướng nóng giòn liên tục từ 06:30 sáng, kẹp trứng ốp la béo ngậy, dưa chuột tươi và nước sốt đậm đà. Phục vụ siêu tốc chỉ trong 2 phút với giá cực kỳ sinh viên 15.000đ.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 95</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="an-vat">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800" class="card-img-top anh-mon-an" alt="Khoai tây lắc phô mai">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">19/11/2026 • Quầy Ăn Vặt</small>
+                <span class="badge bg-success">Ăn vặt • 15.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Khoai tây lắc phô mai - Món ăn vặt "quốc dân" giờ giải lao</h2>
+              <p class="card-text text-muted small">Khoai tây chiên vàng giòn rụm lắc cùng bột phô mai thơm béo, dẫn đầu quầy ăn vặt với 210 đánh giá.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="15.000đ"
+                   data-noi-dung="Tụ tập nhóm bạn giữa các ca học mà gọi một phần Khoai tây lắc phô mai 15.000đ thì chuẩn bài. Khoai tây cọng lớn chiên bằng dầu mới mỗi ngày nên giữ được độ giòn lâu, phủ đều lớp bột phô mai mặn ngọt thơm lừng, chấm kèm tương ớt cay nhẹ cực cuốn.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 210</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="an-vat">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1600628421055-4d30de868b8f?w=800" class="card-img-top anh-mon-an" alt="Bánh tráng trộn thập cẩm">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">16/11/2026 • Quầy Ăn Vặt</small>
+                <span class="badge bg-success">Ăn vặt • 15.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Bánh tráng trộn thập cẩm - Chua cay đậm vị chuẩn gu sinh viên</h2>
+              <p class="card-text text-muted small">Bánh tráng dẻo trộn xoài xanh, khô bò, trứng cút, rau răm và sốt me chua ngọt đầy ú ụ.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="15.000đ"
+                   data-noi-dung="Không cần phải đi đâu xa khỏi cổng trường, ngay tại căng tin NAU đã có món Bánh tráng trộn thập cẩm 15.000đ đầy ắp topping: xoài bào sợi giòn chua, khô bò sợi, trứng cút luộc, đậu phộng rang và nước sốt me bò đặc trưng trộn đều tay ngay khi khách gọi.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 190</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="do-uong">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800" class="card-img-top anh-mon-an" alt="Trà đào cam sả">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">14/11/2026 • Quầy Đồ Uống</small>
+                <span class="badge bg-primary">Đồ uống • 15.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Trà đào cam sả giải nhiệt - Thức uống được gọi nhiều nhất</h2>
+              <p class="card-text text-muted small">Trà đen thanh mát, đào ngâm giòn ngọt và hương sả thơm dịu với 230 lượt yêu thích.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="15.000đ"
+                   data-noi-dung="Đứng đầu bảng xếp hạng đồ uống tại Căng tin Đại học Nghệ An với 230 đánh giá 4.9 sao, Trà đào cam sả được pha chế từ cốt trà đen ủ mới mỗi sáng, kết hợp sả tươi đập dập, cam vàng và những miếng đào ngâm giòn sần sật giúp xua tan mệt mỏi sau giờ học.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 230</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="trang-2" class="row g-4 danh-sach-trang d-none">
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="mon-chinh">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="images/phobotai.jpg" class="card-img-top anh-mon-an" alt="Phở bò tái chín">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">10/11/2026 • Bếp Căng Tin</small>
+                <span class="badge bg-danger">Món chính • 25.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Phở bò tái chín nóng hổi - Ấm bụng những ngày Vinh trở gió</h2>
+              <p class="card-text text-muted small">Nước dùng ninh xương ngọt thanh, thịt bò mềm ngọt và rau thơm tươi sạch chỉ 25.000đ.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="25.000đ"
+                   data-noi-dung="Vào những buổi sáng se lạnh tại Nghệ An, một bát Phở bò tái chín nghi ngút khói tại căng tin là lựa chọn tuyệt vời. Nước dùng được ninh từ xương bò suốt nhiều giờ cùng thảo mộc tự nhiên, chan lên bánh phở mềm và thịt bò tươi thái mỏng.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 84</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="do-uong">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?w=800" class="card-img-top anh-mon-an" alt="Trà sữa trân châu đường đen">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">06/11/2026 • Quầy Đồ Uống</small>
+                <span class="badge bg-primary">Đồ uống • 18.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Trà sữa trân châu đường đen - Ngọt ngào tiếp sức chạy deadline</h2>
+              <p class="card-text text-muted small">Hồng trà sữa béo ngậy kết hợp trân châu đường đen nấu mới dẻo mềm mỗi ngày.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="18.000đ"
+                   data-noi-dung="Không cần tốn 35.000đ - 40.000đ gọi ship ngoài cổng trường, ngay tại Căng tin NAU bạn đã có thể thưởng thức ly Trà sữa trân châu đường đen chuẩn vị chỉ 18.000đ. Trân châu được nấu thủ công dẻo dai, ngấm đẫm đường đen thơm lừng hòa quyện cùng hồng trà sữa đậm vị.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 175</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 the-bai-viet" data-chu-de="do-uong">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800" class="card-img-top anh-mon-an" alt="Cà phê sữa đá pha phin">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <small class="text-muted">02/11/2026 • Quầy Đồ Uống</small>
+                <span class="badge bg-primary">Đồ uống • 12.000đ</span>
+              </div>
+              <h2 class="card-title h5 fw-bold">Cà phê sữa đá pha phin - Bí kíp tỉnh táo ôn thi cuối kỳ</h2>
+              <p class="card-text text-muted small">Cà phê rang xay đậm vị kết hợp sữa đặc thơm ngon với mức giá cực mềm chỉ 12.000đ.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <a href="#" class="text-warning fw-bold text-decoration-none nut-doc-them"
+                   data-gia="12.000đ"
+                   data-noi-dung="Chỉ với 12.000đ, một ly Cà phê sữa đá pha phin truyền thống sẽ giúp bạn tỉnh táo tức thì cho những tiết học buổi chiều hoặc các buổi họp nhóm làm đồ án tại căng tin. Hương cà phê rang mộc đậm đà hòa cùng vị ngọt béo của sữa đặc rất vừa miệng.">
+                   Đọc thêm →
+                </a>
+                <span class="text-muted small"><i class="bi bi-chat-dots"></i> 154</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="khong-tim-thay" class="text-center py-5 d-none">
+        <i class="bi bi-emoji-frown fs-1 text-muted"></i>
+        <p class="text-muted mt-2">Không tìm thấy bài viết nào khớp với từ khóa của bạn.</p>
+      </div>
+      <nav class="mt-5" id="khung-phan-trang">
+        <ul class="pagination justify-content-center gap-2" id="phan-trang">
+          <li class="page-item active"><button type="button" class="page-link rounded-circle" data-so-trang="1">1</button></li>
+          <li class="page-item"><button type="button" class="page-link rounded-circle" data-so-trang="2">2</button></li>
+        </ul>
+      </nav>
+
+    </div>
+  </main>
+  <div class="modal fade" id="bangChiTiet" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5 fw-bold" id="tieu-de-modal">Tiêu đề món ăn</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img id="anh-modal" src="images/comsuonnuong.jpg" class="w-100 rounded mb-3 anh-chi-tiet" alt="Ảnh chi tiết">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span class="text-muted small" id="ngay-modal">Ngày đăng</span>
+            <span class="badge bg-danger fs-6" id="gia-modal">Giá bán</span>
+          </div>
+          <p class="lh-lg" id="noi-dung-modal">Nội dung bài viết...</p>
+
+          <hr class="my-4">
+          <h3 class="fw-bold h6 mb-3"><i class="bi bi-chat-left-text text-warning me-1"></i> Bình luận từ sinh viên NAU</h3>
+          
+          <div id="danh-sach-binh-luan" class="mb-3">
+            <div class="bg-light p-3 rounded mb-2">
+              <div class="d-flex justify-content-between">
+                <strong class="small">Nguyễn Minh Anh - Lớp K12A1 CNTT</strong>
+                <small class="text-muted">2 giờ trước</small>
+              </div>
+              <p class="small mb-0 mt-1 text-secondary">Món này ở căng tin trường mình làm ngon thật sự, giá lại hợp túi tiền sinh viên!</p>
+            </div>
+            <div class="bg-light p-3 rounded mb-2">
+              <div class="d-flex justify-content-between">
+                <strong class="small">Trần Quốc Bảo - Lớp K12 Kế Toán</strong>
+                <small class="text-muted">Hôm qua</small>
+              </div>
+              <p class="small mb-0 mt-1 text-secondary">Trưa nào nhóm mình học xong cũng xuống căng tin gọi món này.</p>
+            </div>
+          </div>
+          <form id="form-binh-luan" class="bg-light p-3 rounded">
+            <div class="row g-2">
+              <div class="col-md-5">
+                <input type="text" id="ten-nguoi-binh-luan" class="form-control form-control-sm" placeholder="Tên & Lớp của bạn..." required>
+              </div>
+              <div class="col-md-5">
+                <input type="text" id="noi-dung-binh-luan" class="form-control form-control-sm" placeholder="Viết cảm nhận về món ăn..." required>
+              </div>
+              <div class="col-md-2">
+                <button type="submit" class="btn btn-warning btn-sm fw-bold w-100">Gửi</button>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <a href="menu.html" class="btn btn-warning text-dark fw-bold"><i class="bi bi-cart-plus"></i> Sang thực đơn đặt món</a>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="bg-dark text-white pt-5 pb-3">
+      <div class="container">
+          <div class="row g-4 mb-4">
+              <div class="col-md-4">
+                  <h2 class="text-warning fw-bold h5">Căng Tin ĐH Nghệ An</h2>
+                  <p class="text-white-50 small">
+                      Phục vụ các bữa ăn sáng, trưa, tối và đồ uống sạch sẽ,
+                      dinh dưỡng với mức giá ưu đãi dành riêng cho sinh viên
+                      và giảng viên nhà trường.
+                  </p>
+              </div>
+              <div class="col-md-4">
+                  <h2 class="text-warning fw-bold h5">Thời gian phục vụ</h2>
+                  <ul class="list-unstyled text-white-50 small">
+                      <li>Bữa sáng: 06:30 - 09:30</li>
+                      <li>Bữa trưa: 10:30 - 13:30</li>
+                      <li>Ăn vặt & Đồ uống: 06:30 - 20:30</li>
+                  </ul>
+              </div>
+              <div class="col-md-4">
+                <h2 class="text-warning fw-bold h5">Góp ý món ăn mới</h2>
+                <div class="input-group input-group-sm">
+                  <input type="text" id="input-gop-y-footer" class="form-control" placeholder="Nhập tên món bạn muốn thêm...">
+                  <button class="btn btn-warning fw-bold" type="button" id="btn-gop-y-footer">Gửi</button>
+                </div>
+              </div>
+          </div>
+          <div class="text-center text-white-50 small border-top border-secondary pt-3">
+              © 2026 Hệ thống Căng tin Sinh viên - Trường Đại học Nghệ An (NAU).
+          </div>
+      </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thực đơn - Căng tin NAU</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="monan.css">
+</head>
+<body>
+  <div class="bg-dark text-white-50 py-2 small border-bottom border-secondary">
+    <div class="container d-flex justify-content-between flex-wrap">
+      <span><i class="bi bi-telephone text-warning"></i> 0238 3855 678</span>
+      <span><i class="bi bi-geo-alt text-warning"></i> Căng Tin - ĐH Nghệ An</span>
+      <span>Mở cửa: Thứ 2 - Thứ 7 | 06:30 - 20:30</span>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="index.html">CĂNG TIN NAU</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuChinh">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuChinh">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+          <li class="nav-item"><a href="gioithieu.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item"><a href="monan.html" class="nav-link active text-warning fw-bold">Thực đơn</a></li>
+          <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="datban.html" class="nav-link">Đặt bàn</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-warning fw-bold text-dark" type="button" data-bs-toggle="offcanvas" data-bs-target="#nganKeoGioHang">
+              <i class="bi bi-cart3"></i> Giỏ hàng <span class="badge bg-dark" id="so-luong-gio">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="banner-trang-con text-center text-white py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">THỰC ĐƠN CĂNG TIN NAU</h1>
+      <p>20 món ăn nóng hổi, ăn vặt hấp dẫn và đồ uống giải nhiệt dành cho sinh viên</p>
+      <a href="index.html" class="text-white text-decoration-none">Trang chủ</a>
+      / <span class="text-warning">Thực đơn</span>
+    </div>
+  </header>
+
+  <main class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">THỰC ĐƠN CỦA CHÚNG TÔI</h2>
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-5" id="bo-loc-mon">
+        <button type="button" class="btn btn-warning fw-bold" data-loai="tat-ca">Tất cả món (20)</button>
+        <button type="button" class="btn btn-outline-dark" data-loai="mon-chinh">Món chính (9)</button>
+        <button type="button" class="btn btn-outline-dark" data-loai="an-vat">Ăn vặt (6)</button>
+        <button type="button" class="btn btn-outline-dark" data-loai="do-uong">Đồ uống (5)</button>
+      </div>
+
+      <div class="row g-4" id="danh-sach-mon">
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="images/ComSuon.png" class="card-img-top anh-mon-an" alt="Cơm sườn nướng mật ong">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Cơm sườn nướng mật ong</h2>
+              <p class="text-muted small">Sườn cốt lết nướng mật ong thơm lừng, trứng ốp la, dưa chua và canh rau.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.9 • 128 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m1" data-ten="Cơm sườn nướng mật ong" data-gia="25000" data-anh="images/comsuonnuong.jpg"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m1" data-ten="Cơm sườn nướng mật ong" data-gia="25000" data-anh="images/comsuonnuong.jpg">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="images/banhmitrung.jpg" class="card-img-top anh-mon-an" alt="Bánh mì trứng">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Bánh mì trứng</h2>
+              <p class="text-muted small">Bánh mì nóng giòn, trứng ốp la thơm ngon.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.7 • 95 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m2" data-ten="Bánh mì trứng" data-gia="15000" data-anh="images/banhmitrung.jpg"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m2" data-ten="Bánh mì trứng" data-gia="15000" data-anh="images/banhmitrung.jpg">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="images/comga.jpg" class="card-img-top anh-mon-an" alt="Cơm gà thơm ngon">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Cơm gà thơm ngon</h2>
+              <p class="text-muted small">Đùi gà luộc da giòn, cơm nóng thơm ngon.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.9 • 142 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">28.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m3" data-ten="Cơm gà thơm ngon" data-gia="28000" data-anh="images/comga.jpg"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m3" data-ten="Cơm gà thơm ngon" data-gia="28000" data-anh="images/comga.jpg">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="images/phobotai.jpg" class="card-img-top anh-mon-an" alt="Phở bò tái chín">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Phở bò tái chín</h2>
+              <p class="text-muted small">Nước dùng ninh xương ngọt thanh, thịt bò mềm và rau thơm tươi.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.8 • 84 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m4" data-ten="Phở bò tái chín" data-gia="25000" data-anh="images/phobo.jpg"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m4" data-ten="Phở bò tái chín" data-gia="25000" data-anh="images/phobo.jpg">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="images/buncha.jpg" class="card-img-top anh-mon-an" alt="Bún chả">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Bún chả</h2>
+              <p class="text-muted small">Bún ăn kèm chả cua và sa tế sả ớt cay nồng.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.9 • 110 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m5" data-ten="Bún chả" data-gia="25000" data-anh="images/Buncha.jpg"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m5" data-ten="Bún chả" data-gia="25000" data-anh="images/Buncha.jpg">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800" class="card-img-top anh-mon-an" alt="Cơm rang dưa bò">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Cơm rang dưa bò</h2>
+              <p class="text-muted small">Cơm rang săn giòn quyện cùng thịt bò xào dưa cải chua ngọt.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.5 • 76 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m6" data-ten="Cơm rang dưa bò" data-gia="25000" data-anh="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m6" data-ten="Cơm rang dưa bò" data-gia="25000" data-anh="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?w=800" class="card-img-top anh-mon-an" alt="Mì xào bò rau cải">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Mì xào bò rau cải</h2>
+              <p class="text-muted small">Mì trứng xào thịt bò thăn mềm và cải ngọt xanh mướt.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.6 • 63 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">22.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m7" data-ten="Mì xào bò rau cải" data-gia="22000" data-anh="https://images.unsplash.com/photo-1552611052-33e04de081de?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m7" data-ten="Mì xào bò rau cải" data-gia="22000" data-anh="https://images.unsplash.com/photo-1552611052-33e04de081de?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800" class="card-img-top anh-mon-an" alt="Cơm cá basa kho tộ">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Cơm cá basa kho tộ</h2>
+              <p class="text-muted small">Cá basa kho tiêu đậm đà, kèm rau luộc và canh chua.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.8 • 54 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">24.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m8" data-ten="Cơm cá basa kho tộ" data-gia="24000" data-anh="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m8" data-ten="Cơm cá basa kho tộ" data-gia="24000" data-anh="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="mon-chinh">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800" class="card-img-top anh-mon-an" alt="Bún chả nướng than hoa">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Bún chả nướng than hoa</h2>
+              <p class="text-muted small">Chả băm và thịt ba chỉ nướng, nước mắm đu đủ chua ngọt, rau sống.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.7 • 89 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m9" data-ten="Bún chả nướng than hoa" data-gia="25000" data-anh="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m9" data-ten="Bún chả nướng than hoa" data-gia="25000" data-anh="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="an-vat">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800" class="card-img-top anh-mon-an" alt="Khoai tây lắc phô mai">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Khoai tây lắc phô mai</h2>
+              <p class="text-muted small">Khoai tây chiên vàng giòn rụm lắc cùng bột phô mai thơm béo.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.9 • 210 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m10" data-ten="Khoai tây lắc phô mai" data-gia="15000" data-anh="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m10" data-ten="Khoai tây lắc phô mai" data-gia="15000" data-anh="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="an-vat">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=800" class="card-img-top anh-mon-an" alt="Gà viên chiên giòn sốt cay">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Gà viên chiên giòn sốt cay</h2>
+              <p class="text-muted small">Gà popcorn chiên giòn tan áo lớp sốt cay ngọt hấp dẫn.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.8 • 156 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">18.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m11" data-ten="Gà viên chiên giòn sốt cay" data-gia="18000" data-anh="https://images.unsplash.com/photo-1562967914-608f82629710?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m11" data-ten="Gà viên chiên giòn sốt cay" data-gia="18000" data-anh="https://images.unsplash.com/photo-1562967914-608f82629710?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="an-vat">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1600628421055-4d30de868b8f?w=800" class="card-img-top anh-mon-an" alt="Bánh tráng trộn thập cẩm">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Bánh tráng trộn thập cẩm</h2>
+              <p class="text-muted small">Bánh tráng trộn xoài, khô bò, trứng cút, rau răm và sốt me.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.9 • 190 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m12" data-ten="Bánh tráng trộn thập cẩm" data-gia="15000" data-anh="https://images.unsplash.com/photo-1600628421055-4d30de868b8f?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m12" data-ten="Bánh tráng trộn thập cẩm" data-gia="15000" data-anh="https://images.unsplash.com/photo-1600628421055-4d30de868b8f?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="an-vat">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=800" class="card-img-top anh-mon-an" alt="Xúc xích Đức nướng đá">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Xúc xích Đức nướng đá (2 cây)</h2>
+              <p class="text-muted small">Xúc xích thịt tươi nướng nóng giòn, chấm tương ớt và sốt mayo.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.5 • 112 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m13" data-ten="Xúc xích Đức nướng đá (2 cây)" data-gia="15000" data-anh="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m13" data-ten="Xúc xích Đức nướng đá (2 cây)" data-gia="15000" data-anh="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="an-vat">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800" class="card-img-top anh-mon-an" alt="Nem chua rán giòn">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Nem chua rán giòn (5 chiếc)</h2>
+              <p class="text-muted small">Nem chua tẩm bột chiên vàng, bên trong dẻo ngọt.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.7 • 98 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">18.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m14" data-ten="Nem chua rán giòn (5 chiếc)" data-gia="18000" data-anh="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m14" data-ten="Nem chua rán giòn (5 chiếc)" data-gia="18000" data-anh="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="an-vat">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800" class="card-img-top anh-mon-an" alt="Bánh mì nướng muối ớt">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Bánh mì nướng muối ớt</h2>
+              <p class="text-muted small">Bánh mì nướng giòn phết bơ tỏi muối ớt, phủ chà bông và hành phi.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.6 • 81 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m15" data-ten="Bánh mì nướng muối ớt" data-gia="15000" data-anh="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m15" data-ten="Bánh mì nướng muối ớt" data-gia="15000" data-anh="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="do-uong">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800" class="card-img-top anh-mon-an" alt="Trà đào cam sả">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Trà đào cam sả</h2>
+              <p class="text-muted small">Trà đen thanh mát, đào ngâm giòn ngọt và hương sả thơm dịu.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.9 • 230 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m16" data-ten="Trà đào cam sả" data-gia="15000" data-anh="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m16" data-ten="Trà đào cam sả" data-gia="15000" data-anh="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="do-uong">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?w=800" class="card-img-top anh-mon-an" alt="Trà sữa trân châu đường đen">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Trà sữa trân châu đường đen</h2>
+              <p class="text-muted small">Hồng trà sữa béo ngậy kết hợp trân châu đường đen dẻo mềm.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.8 • 175 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">18.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m17" data-ten="Trà sữa trân châu đường đen" data-gia="18000" data-anh="https://images.unsplash.com/photo-1558857563-b371033873b8?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m17" data-ten="Trà sữa trân châu đường đen" data-gia="18000" data-anh="https://images.unsplash.com/photo-1558857563-b371033873b8?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="do-uong">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800" class="card-img-top anh-mon-an" alt="Cà phê sữa đá pha phin">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Cà phê sữa đá pha phin</h2>
+              <p class="text-muted small">Cà phê rang xay đậm vị, kết hợp sữa đặc thơm ngon.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.9 • 154 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">12.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m18" data-ten="Cà phê sữa đá pha phin" data-gia="12000" data-anh="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m18" data-ten="Cà phê sữa đá pha phin" data-gia="12000" data-anh="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="do-uong">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800" class="card-img-top anh-mon-an" alt="Trà chanh Quảng Đông">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Trà chanh Quảng Đông giã tay</h2>
+              <p class="text-muted small">Chanh tươi giã tay thơm lừng hòa quyện vị trà nhài thanh khiết.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.7 • 132 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">12.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m19" data-ten="Trà chanh Quảng Đông giã tay" data-gia="12000" data-anh="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m19" data-ten="Trà chanh Quảng Đông giã tay" data-gia="12000" data-anh="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mon-item" data-loai="do-uong">
+          <div class="card card-mon h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1613478223719-2ab802602423?w=800" class="card-img-top anh-mon-an" alt="Nước cam vắt nguyên chất">
+            <div class="card-body d-flex flex-column">
+              <h2 class="fw-bold h5">Nước cam vắt nguyên chất</h2>
+              <p class="text-muted small">Cam sành tươi vắt nguyên chất, giàu vitamin C.</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted">(4.8 • 94 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m20" data-ten="Nước cam vắt nguyên chất" data-gia="15000" data-anh="https://images.unsplash.com/photo-1613478223719-2ab802602423?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m20" data-ten="Nước cam vắt nguyên chất" data-gia="15000" data-anh="https://images.unsplash.com/photo-1613478223719-2ab802602423?w=800">Mua ngay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="nganKeoGioHang">
+    <div class="offcanvas-header bg-dark text-white">
+      <h2 class="offcanvas-title text-warning fw-bold h5"><i class="bi bi-bag-check"></i> GIỎ HÀNG CỦA BẠN</h2>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="noi-dung-gio-hang" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between mb-3">
+          <strong class="fs-5">Tổng tiền:</strong>
+          <strong class="fs-4 text-danger" id="tong-tien-gio">0đ</strong>
+        </div>
+        <div class="d-grid gap-2">
+          <button type="button" class="btn btn-warning fw-bold" id="nut-thanh-toan"><i class="bi bi-credit-card"></i> MUA NGAY / THANH TOÁN</button>
+          <button type="button" class="btn btn-outline-danger" id="nut-xoa-gio">Xóa tất cả giỏ hàng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="khung-thong-bao-noi" class="position-fixed bottom-0 end-0 p-3" style="z-index:2000"></div>
+
+  <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-md-4">
+          <h2 class="text-warning fw-bold h5">Căng Tin ĐH Nghệ An</h2>
+          <p class="text-white-50 small">Phục vụ các bữa ăn sáng, trưa, tối và đồ uống sạch sẽ, dinh dưỡng với mức giá ưu đãi dành riêng cho sinh viên và giảng viên nhà trường.</p>
+        </div>
+        <div class="col-md-4">
+          <h2 class="text-warning fw-bold h5">Thời gian phục vụ</h2>
+          <ul class="list-unstyled text-white-50 small">
+            <li>Bữa sáng: 06:30 - 09:30</li>
+            <li>Bữa trưa: 10:30 - 13:30</li>
+            <li>Ăn vặt & Đồ uống: 06:30 - 20:30</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h2 class="text-warning fw-bold h5">Góp ý món ăn mới</h2>
+          <div class="input-group input-group-sm">
+            <input type="text" class="form-control" placeholder="Nhập tên món bạn muốn thêm...">
+            <button class="btn btn-warning fw-bold" type="button">Gửi</button>
+          </div>
+        </div>
+      </div>
+      <div class="text-center text-white-50 small border-top border-secondary pt-3">
+        © 2026 Hệ thống Căng tin Sinh viên - Trường Đại học Nghệ An (NAU).
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+.banner-trang-con {
+  position: relative;
+  overflow: hidden;
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.anh-nen-banner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(35%);
+  z-index: 0;
+}
+.banner-trang-con .container {
+  position: relative;
+  z-index: 1;
+}
+.anh-mon-an {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+.anh-chi-tiet {
+  height: 320px;
+  object-fit: cover;
+}
+.card {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.22) !important;
+}
+#phan-trang .page-link {
+  width: 40px;
+  height: 40px;
+  color: #f59e0b;
+  border-color: #f59e0b;
+  font-weight: bold;
+}
+
+#phan-trang .page-item.active .page-link {
+  background-color: #f59e0b;
+  border-color: #f59e0b;
+  color: #fff;
+}
