@@ -21,7 +21,7 @@
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
     <div class="container">
       <a class="navbar-brand fw-bold text-warning" href="index.html">CĂNG TIN NAU</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuChinh">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuChinh" aria-label="Mở menu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="menuChinh">
@@ -32,9 +32,9 @@
           <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
           <li class="nav-item"><a href="datban.html" class="nav-link">Đặt bàn</a></li>
           <li class="nav-item ms-lg-3">
-            <a href="monan.html" class="btn btn-warning fw-bold text-dark">
-              <i class="bi bi-cart3"></i> Đặt món ngay
-            </a>
+            <button class="btn btn-warning fw-bold text-dark" type="button" data-bs-toggle="offcanvas" data-bs-target="#nganKeoGioHang">
+              <i class="bi bi-cart3"></i> Giỏ hàng <span class="badge bg-dark" id="so-luong-gio">0</span>
+            </button>
           </li>
         </ul>
       </div>
@@ -51,8 +51,8 @@
           <h1 class="display-4 fw-bold">Căng Tin Sinh Viên ĐH Nghệ An</h1>
           <p class="lead">Ngon - Sạch - Giá sinh viên, phục vụ tận tâm mỗi ngày</p>
           <div>
-            <a href="menu.html" class="btn btn-warning btn-lg fw-bold me-2">Xem thực đơn</a>
-            <a href="reservation.html" class="btn btn-outline-light btn-lg">Đặt bàn nhóm</a>
+            <a href="monan.html" class="btn btn-warning btn-lg fw-bold me-2">Xem thực đơn</a>
+            <a href="datban.html" class="btn btn-outline-light btn-lg">Đặt bàn nhóm</a>
           </div>
         </div>
       </div>
@@ -63,7 +63,7 @@
         <div class="carousel-caption d-flex flex-column justify-content-center h-100">
           <h1 class="display-4 fw-bold">Bữa Sáng Nhanh Gọn - Bữa Trưa Đủ Chất</h1>
           <p class="lead">Thực đơn đa dạng với nhiều món ăn và đồ uống hấp dẫn</p>
-          <a href="menu.html" class="btn btn-warning btn-lg fw-bold">Đặt món ngay</a>
+          <a href="monan.html" class="btn btn-warning btn-lg fw-bold">Đặt món ngay</a>
         </div>
       </div>
       <div class="carousel-item">
@@ -73,14 +73,14 @@
         <div class="carousel-caption d-flex flex-column justify-content-center h-100">
           <h1 class="display-4 fw-bold">Hương vị tươi ngon – Mỗi ngày thêm vui.</h1>
           <p class="lead">Thực đơn đa dạng với nhiều món ăn và đồ uống hấp dẫn</p>
-          <a href="menu.html" class="btn btn-warning btn-lg fw-bold">Đặt món ngay</a>
+          <a href="monan.html" class="btn btn-warning btn-lg fw-bold">Đặt món ngay</a>
         </div>
       </div>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#slideTrangChu" data-bs-slide="prev">
+    <button class="carousel-control-prev" type="button" data-bs-target="#slideTrangChu" data-bs-slide="prev" aria-label="Slide trước">
       <span class="carousel-control-prev-icon"></span>
     </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#slideTrangChu" data-bs-slide="next">
+    <button class="carousel-control-next" type="button" data-bs-target="#slideTrangChu" data-bs-slide="next" aria-label="Slide tiếp theo">
       <span class="carousel-control-next-icon"></span>
     </button>
   </div>
@@ -96,7 +96,7 @@
           <h2 class="fw-bold mb-3">Không Gian Ẩm Thực Và Học Nhóm Lý Tưởng Tại NAU</h2>
           <p class="text-muted">Căng tin Trường Đại học Nghệ An được đầu tư khang trang, sạch sẽ, hướng đến việc phục vụ những bữa ăn ngon, đảm bảo vệ sinh và phù hợp với nhu cầu của sinh viên.</p>
           <p class="text-muted">Mức giá phù hợp với túi tiền sinh viên, thực đơn đa dạng từ bữa sáng, cơm trưa đến đồ ăn vặt và đồ uống.</p>
-          <a href="about.html" class="btn btn-dark">Tìm hiểu thêm <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="gioithieu.html" class="btn btn-dark">Tìm hiểu thêm <i class="fa-solid fa-arrow-right"></i></a>
         </div>
       </div>
     </div>
@@ -135,75 +135,67 @@
       <div class="row g-4">
         <div class="col-sm-6 col-lg-3">
           <div class="card h-100 border-0 shadow-sm">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.yLDdvZNyI_a876RPw5VX6QHaEL?r=0&pid=Api&h=220&P=0" class="card-img-top anh-mon-an" alt="Món ăn Trung Hoa">
-            <div class="card-body">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.yLDdvZNyI_a876RPw5VX6QHaEL?r=0&pid=Api&h=220&P=0" class="card-img-top anh-mon-an" alt="Cơm sườn nướng">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Cơm sườn nướng</h2>
               <p class="text-muted small">Cơm nóng, sườn nướng thơm ngon, ăn kèm rau và nước mắm.</p>
-              <div class="text-warning mb-2">
-                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                <small class="text-muted">(5 sao)</small>
-              </div>
-              <div class="d-flex justify-content-between align-items-center">
-                <span class="fw-bold text-danger">25.000đ</span>
-                <a href="menu.html" class="btn btn-warning btn-sm">Xem món</a>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.9 • 128 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m1" data-ten="Cơm sườn nướng" data-gia="25000" data-anh="https://tse4.mm.bing.net/th/id/OIP.yLDdvZNyI_a876RPw5VX6QHaEL?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m1" data-ten="Cơm sườn nướng" data-gia="25000" data-anh="https://tse4.mm.bing.net/th/id/OIP.yLDdvZNyI_a876RPw5VX6QHaEL?r=0&pid=Api&h=220&P=0">Mua ngay</button>
               </div>
             </div>
           </div>
         </div>
         <div class="col-sm-6 col-lg-3">
           <div class="card h-100 border-0 shadow-sm">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.0DEQd-G61_Y9LNtJvx7ofAHaEL?r=0&pid=Api&h=220&P=0" class="card-img-top anh-mon-an" alt="Bánh mì và trứng">
-            <div class="card-body">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.0DEQd-G61_Y9LNtJvx7ofAHaEL?r=0&pid=Api&h=220&P=0" class="card-img-top anh-mon-an" alt="Bánh mì chảo">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Bánh mì chảo</h2>
               <p class="text-muted small">Bánh mì giòn, trứng, xúc xích và nước sốt đậm đà.</p>
-              <div class="text-warning mb-2">
-                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
-                <small class="text-muted">(4 sao)</small>
-              </div>
-              <div class="d-flex justify-content-between align-items-center">
-                <span class="fw-bold text-danger">20.000đ</span>
-                <a href="menu.html" class="btn btn-warning btn-sm">Xem món</a>
+              <p class="text-warning mb-2">★★★★☆ <span class="text-muted small">(4.6 • 86 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">20.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="tc2" data-ten="Bánh mì chảo" data-gia="20000" data-anh="https://tse4.mm.bing.net/th/id/OIP.0DEQd-G61_Y9LNtJvx7ofAHaEL?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="tc2" data-ten="Bánh mì chảo" data-gia="20000" data-anh="https://tse4.mm.bing.net/th/id/OIP.0DEQd-G61_Y9LNtJvx7ofAHaEL?r=0&pid=Api&h=220&P=0">Mua ngay</button>
               </div>
             </div>
           </div>
         </div>
         <div class="col-sm-6 col-lg-3">
           <div class="card h-100 border-0 shadow-sm">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.3VSts7pEEOmlNz-lz0jHLgHaGe?r=0&pid=Api&h=220&P=0" class="card-img-top anh-mon-an" alt="Trà đào">
-            <div class="card-body">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.3VSts7pEEOmlNz-lz0jHLgHaGe?r=0&pid=Api&h=220&P=0" class="card-img-top anh-mon-an" alt="Trà đào cam sả">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Trà đào cam sả</h2>
               <p class="text-muted small">Trà thanh mát kết hợp đào và hương sả thơm dịu.</p>
-              <div class="text-warning mb-2">
-                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                <small class="text-muted">(5 sao)</small>
-              </div>
-              <div class="d-flex justify-content-between align-items-center">
-                <span class="fw-bold text-danger">15.000đ</span>
-                <a href="menu.html" class="btn btn-warning btn-sm">Xem món</a>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.9 • 230 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m16" data-ten="Trà đào cam sả" data-gia="15000" data-anh="https://tse4.mm.bing.net/th/id/OIP.3VSts7pEEOmlNz-lz0jHLgHaGe?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m16" data-ten="Trà đào cam sả" data-gia="15000" data-anh="https://tse4.mm.bing.net/th/id/OIP.3VSts7pEEOmlNz-lz0jHLgHaGe?r=0&pid=Api&h=220&P=0">Mua ngay</button>
               </div>
             </div>
           </div>
         </div>
         <div class="col-sm-6 col-lg-3">
           <div class="card h-100 border-0 shadow-sm">
-            <img src="https://tse1.mm.bing.net/th/id/OIP._Xi6cY10Hs56AuWjHN5uOgHaFa?r=0&pid=Api&h=220&P=0" class="card-img-top anh-mon-an" alt="Mì ramen">
-            <div class="card-body">
+            <img src="https://tse1.mm.bing.net/th/id/OIP._Xi6cY10Hs56AuWjHN5uOgHaFa?r=0&pid=Api&h=220&P=0" class="card-img-top anh-mon-an" alt="Mì trộn đặc biệt">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Mì trộn đặc biệt</h2>
               <p class="text-muted small">Mì dai ngon, trứng, rau và nước sốt hấp dẫn.</p>
-              <div class="text-warning mb-2">
-                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
-                <small class="text-muted">(4 sao)</small>
-              </div>
-              <div class="d-flex justify-content-between align-items-center">
-                <span class="fw-bold text-danger">22.000đ</span>
-                <a href="menu.html" class="btn btn-warning btn-sm">Xem món</a>
+              <p class="text-warning mb-2">★★★★☆ <span class="text-muted small">(4.7 • 104 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">22.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="tc4" data-ten="Mì trộn đặc biệt" data-gia="22000" data-anh="https://tse1.mm.bing.net/th/id/OIP._Xi6cY10Hs56AuWjHN5uOgHaFa?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="tc4" data-ten="Mì trộn đặc biệt" data-gia="22000" data-anh="https://tse1.mm.bing.net/th/id/OIP._Xi6cY10Hs56AuWjHN5uOgHaFa?r=0&pid=Api&h=220&P=0">Mua ngay</button>
               </div>
             </div>
           </div>
         </div>
       </div>
       <div class="text-center mt-4">
-        <a href="menu.html" class="btn btn-warning fw-bold px-4">Xem toàn bộ thực đơn <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="monan.html" class="btn btn-warning fw-bold px-4">Xem toàn bộ thực đơn <i class="fa-solid fa-arrow-right"></i></a>
       </div>
     </div>
   </section>
@@ -217,39 +209,59 @@
 
       <h3 class="fw-bold mb-4"><i class="fa-solid fa-bowl-food text-warning"></i> Món ăn sáng</h3>
       <div class="row g-4 mb-5">
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.wbxHcrLMtSx73_98wL9rOgHaE7?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Pizza">
-            <div class="card-body">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.wbxHcrLMtSx73_98wL9rOgHaE7?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Bánh mì trứng">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Bánh mì trứng</h2>
-              <p class="text-danger fw-bold mb-0">15.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.7 • 95 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m2" data-ten="Bánh mì trứng" data-gia="15000" data-anh="https://tse4.mm.bing.net/th/id/OIP.wbxHcrLMtSx73_98wL9rOgHaE7?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m2" data-ten="Bánh mì trứng" data-gia="15000" data-anh="https://tse4.mm.bing.net/th/id/OIP.wbxHcrLMtSx73_98wL9rOgHaE7?r=0&pid=Api&h=220&P=0">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://tse3.mm.bing.net/th/id/OIP.RCAdBw1IB4qUMmydeoZ4lQHaEK?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Mì">
-            <div class="card-body">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.RCAdBw1IB4qUMmydeoZ4lQHaEK?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Mì trứng">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Mì trứng</h2>
-              <p class="text-danger fw-bold mb-0">18.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.6 • 72 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">18.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="s2" data-ten="Mì trứng" data-gia="18000" data-anh="https://tse3.mm.bing.net/th/id/OIP.RCAdBw1IB4qUMmydeoZ4lQHaEK?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="s2" data-ten="Mì trứng" data-gia="18000" data-anh="https://tse3.mm.bing.net/th/id/OIP.RCAdBw1IB4qUMmydeoZ4lQHaEK?r=0&pid=Api&h=220&P=0">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.ReBp54udaUhZLew6PAoVpQHaEK?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Súp">
-            <div class="card-body">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.ReBp54udaUhZLew6PAoVpQHaEK?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Súp gà">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Súp gà</h2>
-              <p class="text-danger fw-bold mb-0">15.000đ</p>
+              <p class="text-warning mb-2">★★★★☆ <span class="text-muted small">(4.5 • 64 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="s3" data-ten="Súp gà" data-gia="15000" data-anh="https://tse4.mm.bing.net/th/id/OIP.ReBp54udaUhZLew6PAoVpQHaEK?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="s3" data-ten="Súp gà" data-gia="15000" data-anh="https://tse4.mm.bing.net/th/id/OIP.ReBp54udaUhZLew6PAoVpQHaEK?r=0&pid=Api&h=220&P=0">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
             <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" class="anh-mon-an card-img-top" alt="Hamburger">
-            <div class="card-body">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Hamburger</h2>
-              <p class="text-danger fw-bold mb-0">25.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.8 • 88 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="s4" data-ten="Hamburger" data-gia="25000" data-anh="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="s4" data-ten="Hamburger" data-gia="25000" data-anh="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
@@ -257,39 +269,59 @@
 
       <h3 class="fw-bold mb-4"><i class="fa-solid fa-utensils text-warning"></i> Cơm trưa</h3>
       <div class="row g-4 mb-5">
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800" class="anh-mon-an card-img-top" alt="Cơm">
-            <div class="card-body">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800" class="anh-mon-an card-img-top" alt="Cơm gà chiên">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Cơm gà chiên</h2>
-              <p class="text-danger fw-bold mb-0">25.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.9 • 142 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m3" data-ten="Cơm gà chiên" data-gia="25000" data-anh="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m3" data-ten="Cơm gà chiên" data-gia="25000" data-anh="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://tse1.mm.bing.net/th/id/OIP.inv87C4NaZxo9IAGlJqNdQHaEo?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Món canh">
-            <div class="card-body">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.inv87C4NaZxo9IAGlJqNdQHaEo?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Cơm thịt kho">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Cơm thịt kho</h2>
-              <p class="text-danger fw-bold mb-0">25.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.8 • 91 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="c2" data-ten="Cơm thịt kho" data-gia="25000" data-anh="https://tse1.mm.bing.net/th/id/OIP.inv87C4NaZxo9IAGlJqNdQHaEo?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="c2" data-ten="Cơm thịt kho" data-gia="25000" data-anh="https://tse1.mm.bing.net/th/id/OIP.inv87C4NaZxo9IAGlJqNdQHaEo?r=0&pid=Api&h=220&P=0">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://tse3.mm.bing.net/th/id/OIP.jHMPsatLOLpTEMd0x2qQrgHaD4?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Món ăn">
-            <div class="card-body">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.jHMPsatLOLpTEMd0x2qQrgHaD4?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Cơm bò xào">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Cơm bò xào</h2>
-              <p class="text-danger fw-bold mb-0">30.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.7 • 79 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">30.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="c3" data-ten="Cơm bò xào" data-gia="30000" data-anh="https://tse3.mm.bing.net/th/id/OIP.jHMPsatLOLpTEMd0x2qQrgHaD4?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="c3" data-ten="Cơm bò xào" data-gia="30000" data-anh="https://tse3.mm.bing.net/th/id/OIP.jHMPsatLOLpTEMd0x2qQrgHaD4?r=0&pid=Api&h=220&P=0">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.U_KUpm3SRvRH9ws6WlYW8QHaEG?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Món ăn">
-            <div class="card-body">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.U_KUpm3SRvRH9ws6WlYW8QHaEG?r=0&pid=Api&h=220&P=0" class="anh-mon-an card-img-top" alt="Cơm cá chiên">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Cơm cá chiên</h2>
-              <p class="text-danger fw-bold mb-0">25.000đ</p>
+              <p class="text-warning mb-2">★★★★☆ <span class="text-muted small">(4.6 • 58 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">25.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="c4" data-ten="Cơm cá chiên" data-gia="25000" data-anh="https://tse4.mm.bing.net/th/id/OIP.U_KUpm3SRvRH9ws6WlYW8QHaEG?r=0&pid=Api&h=220&P=0"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="c4" data-ten="Cơm cá chiên" data-gia="25000" data-anh="https://tse4.mm.bing.net/th/id/OIP.U_KUpm3SRvRH9ws6WlYW8QHaEG?r=0&pid=Api&h=220&P=0">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
@@ -297,39 +329,59 @@
 
       <h3 class="fw-bold mb-4"><i class="fa-solid fa-cookie-bite text-warning"></i> Đồ ăn vặt</h3>
       <div class="row g-4 mb-5">
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
             <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800" class="anh-mon-an card-img-top" alt="Khoai tây chiên">
-            <div class="card-body">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Khoai tây chiên</h2>
-              <p class="text-danger fw-bold mb-0">15.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.9 • 210 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m10" data-ten="Khoai tây chiên" data-gia="15000" data-anh="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m10" data-ten="Khoai tây chiên" data-gia="15000" data-anh="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800" class="anh-mon-an card-img-top" alt="Bánh">
-            <div class="card-body">
+            <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800" class="anh-mon-an card-img-top" alt="Bánh hamburger mini">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Bánh hamburger mini</h2>
-              <p class="text-danger fw-bold mb-0">20.000đ</p>
+              <p class="text-warning mb-2">★★★★☆ <span class="text-muted small">(4.6 • 83 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">20.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="av2" data-ten="Bánh hamburger mini" data-gia="20000" data-anh="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="av2" data-ten="Bánh hamburger mini" data-gia="20000" data-anh="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800" class="anh-mon-an card-img-top" alt="Kem">
-            <div class="card-body">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800" class="anh-mon-an card-img-top" alt="Kem tươi">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Kem tươi</h2>
-              <p class="text-danger fw-bold mb-0">12.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.8 • 119 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">12.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="av3" data-ten="Kem tươi" data-gia="12000" data-anh="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="av3" data-ten="Kem tươi" data-gia="12000" data-anh="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
             <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800" class="anh-mon-an card-img-top" alt="Bánh ngọt">
-            <div class="card-body">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Bánh ngọt</h2>
-              <p class="text-danger fw-bold mb-0">18.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.7 • 94 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">18.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="av4" data-ten="Bánh ngọt" data-gia="18000" data-anh="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="av4" data-ten="Bánh ngọt" data-gia="18000" data-anh="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
@@ -337,39 +389,59 @@
 
       <h3 class="fw-bold mb-4"><i class="fa-solid fa-mug-hot text-warning"></i> Đồ uống</h3>
       <div class="row g-4">
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800" class="anh-mon-an card-img-top" alt="Trà">
-            <div class="card-body">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800" class="anh-mon-an card-img-top" alt="Trà đào">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Trà đào</h2>
-              <p class="text-danger fw-bold mb-0">15.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.9 • 230 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m16" data-ten="Trà đào" data-gia="15000" data-anh="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m16" data-ten="Trà đào" data-gia="15000" data-anh="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800" class="anh-mon-an card-img-top" alt="Cà phê">
-            <div class="card-body">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800" class="anh-mon-an card-img-top" alt="Cà phê sữa">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Cà phê sữa</h2>
-              <p class="text-danger fw-bold mb-0">15.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.9 • 154 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">15.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m18" data-ten="Cà phê sữa" data-gia="15000" data-anh="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m18" data-ten="Cà phê sữa" data-gia="15000" data-anh="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
-            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=800" class="anh-mon-an card-img-top" alt="Nước ép">
-            <div class="card-body">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=800" class="anh-mon-an card-img-top" alt="Nước ép trái cây">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Nước ép trái cây</h2>
-              <p class="text-danger fw-bold mb-0">18.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.8 • 94 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">18.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="du3" data-ten="Nước ép trái cây" data-gia="18000" data-anh="https://images.unsplash.com/photo-1546173159-315724a31696?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="du3" data-ten="Nước ép trái cây" data-gia="18000" data-anh="https://images.unsplash.com/photo-1546173159-315724a31696?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-6">
+        <div class="col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm">
             <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=800" class="anh-mon-an card-img-top" alt="Trà sữa">
-            <div class="card-body">
+            <div class="card-body d-flex flex-column">
               <h2 class="fw-bold h5">Trà sữa</h2>
-              <p class="text-danger fw-bold mb-0">20.000đ</p>
+              <p class="text-warning mb-2">★★★★★ <span class="text-muted small">(4.8 • 175 đánh giá)</span></p>
+              <h2 class="text-danger fw-bold h5 mb-3">20.000đ</h2>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-dark btn-sm flex-fill nut-them-gio" data-id="m17" data-ten="Trà sữa" data-gia="20000" data-anh="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=800"><i class="bi bi-cart-plus"></i> Thêm giỏ</button>
+                <button class="btn btn-warning btn-sm flex-fill nut-mua-ngay" data-id="m17" data-ten="Trà sữa" data-gia="20000" data-anh="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=800">Mua ngay</button>
+              </div>
             </div>
           </div>
         </div>
@@ -526,6 +598,28 @@
     </div>
   </section>
 
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="nganKeoGioHang">
+    <div class="offcanvas-header bg-dark text-white">
+      <h2 class="offcanvas-title text-warning fw-bold h5"><i class="bi bi-bag-check"></i> GIỎ HÀNG CỦA BẠN</h2>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Đóng"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="noi-dung-gio-hang" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between mb-3">
+          <strong class="fs-5">Tổng tiền:</strong>
+          <strong class="fs-4 text-danger" id="tong-tien-gio">0đ</strong>
+        </div>
+        <div class="d-grid gap-2">
+          <button type="button" class="btn btn-warning fw-bold" id="nut-thanh-toan"><i class="bi bi-credit-card"></i> MUA NGAY / THANH TOÁN</button>
+          <button type="button" class="btn btn-outline-danger" id="nut-xoa-gio">Xóa tất cả giỏ hàng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="khung-thong-bao-noi" class="position-fixed bottom-0 end-0 p-3" style="z-index:2000"></div>
+
   <footer class="bg-dark text-white pt-5 pb-3">
     <div class="container">
       <div class="row g-4 mb-4">
@@ -560,5 +654,6 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="menu.js"></script>
 </body>
 </html>
